@@ -1,6 +1,6 @@
 # Aria Bolour
 
-### Senior iOS Engineer · Apple Platform Architect
+### Senior iOS Engineer · AI Engineer · Software Engineer · Apple Platform Architect
 
 > **Building software that lasts.**
 
